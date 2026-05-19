@@ -1,0 +1,42 @@
+header{ 
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #FF8383;
+    
+}
+main {
+    background-color: #FFEDCE;
+    
+}
+h2 {
+ background-color:orange;
+}
+nav,footer {
+    background-color: red;
+}
+
+.catalogo{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px 15%;
+}
+
+
+.card{
+    background-color: rgb(245, 131, 66);
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 20px;
+    width:150px;
+    text-align: center;
+    height: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-between;
+
+}
+@media(min-width:768px){
+}
